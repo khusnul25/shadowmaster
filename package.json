@@ -1,0 +1,9 @@
+{
+  "name": "shadow-march-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "vercel dev" },
+  "dependencies": { "mongoose": "^8.19.1" },
+  "devDependencies": { "vercel": "^39.2.2" }
+}
